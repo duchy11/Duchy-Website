@@ -82,3 +82,36 @@ h1 {
     transform: translateY(-8px) scale(1.03);
     box-shadow: 0 22px 45px rgba(255, 107, 129, 0.4);
 }
+.projects-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto 60px; /* Adds breathing room at the bottom of the page */
+
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 20px;
+    padding: 25px;
+    width: 440px;           /* Gives comfortable space on the left and right */
+    height: auto;           /* Lets the card stretch to fit the whole phone frame */
+    box-sizing: border-box;
+    box-shadow: 0 8px 32px rgba(255, 105, 135, 0.2);
+    text-align: center;
+}
+
+.project-card iframe {
+    width: 392px;           /* Full width of the Code.org phone frame */
+    height: 640px;          /* Full height so the bottom & button don't clip */
+    border: 0;
+    border-radius: 14px;
+    margin: 15px auto 20px;
+    display: block;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
